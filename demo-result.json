@@ -1,0 +1,19 @@
+{
+  "invoice": {
+    "amount_xlm": "25",
+    "balance_id": "00000000e02e72ef2ac629154fda908d6a557cff68ae374dba7d907465d6c02f9a2e3194",
+    "claim_tx": "be8666e503c8d58270913c7cb57f948c1018b54696863b25b362f2fc546500b8",
+    "created_at": 1797235747,
+    "freelancer": "GBDGB2O4A2EMRZG3KPLNQGUEGH325T5KHHYWFCFDZDYK47BHXKGVBV32",
+    "fund_tx": "ca149d69d404ab09753b2762d025f3de1da689103481c3e7db9b89e2a2893e31",
+    "invoice_id": "inv_a855055fc5ea1139",
+    "memo": "OrbitPay demo",
+    "payer": "GB3HQZFBPBWH3UZNAVTBXBZDEKPJYP3KK2H6CRSD7P7CUJ4ETQ5EXNPS",
+    "refund_at": 1797322147,
+    "release_at": 1797235767,
+    "status": "claimed",
+    "title": "Logo design milestone"
+  },
+  "payer": "GB3HQZFBPBWH3UZNAVTBXBZDEKPJYP3KK2H6CRSD7P7CUJ4ETQ5EXNPS",
+  "freelancer": "GBDGB2O4A2EMRZG3KPLNQGUEGH325T5KHHYWFCFDZDYK47BHXKGVBV32"
+}

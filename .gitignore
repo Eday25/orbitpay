@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+invoices.json
+*-keys.json
